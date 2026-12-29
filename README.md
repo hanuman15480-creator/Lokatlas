@@ -1,1 +1,1 @@
-# Lokatlas
+# LokAtlas\n\nA mobile-first prototype for a community-powered India place discovery platform.\n\n## Run locally\n\nInstall dependencies with `npm install`, then run `npm run dev`.\n
